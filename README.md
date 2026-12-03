@@ -1,40 +1,63 @@
-# posto-de-saude
-## Projetos de Análise de Dados — Posto de Saúde
+# 🏥 Projetos de Análise de Dados
 
-Este repositório reúne cinco projetos desenvolvidos durante o Bootcamp de Análise de Dados da Generation Brasil.
+## 📌 Sobre o repositório
 
-O tema escolhido foi **Posto de Saúde**, com o objetivo de trabalhar com dados fictícios relacionados à rotina de atendimentos em uma unidade de saúde.
+Este repositório reúne uma série de projetos práticos de Análise de Dados, desenvolvidos a partir de um cenário fictício de uma unidade de saúde chamada **Rede VidaMais Saúde**.
 
-A proposta é desenvolver conhecimentos em análise de dados, organização de informações e construção de projetos práticos, utilizando situações inspiradas na área da saúde.
+A proposta é trabalhar com dados relacionados à rotina de um posto de saúde, explorando diferentes etapas do processo de análise: desde a criação e organização de bases de dados até a análise, interpretação e visualização das informações.
 
-## Objetivo
+Os projetos são desenvolvidos de forma independente, mas compartilham o mesmo contexto, permitindo explorar diferentes ferramentas e técnicas de análise de dados.
 
-Explorar dados relacionados aos atendimentos de um posto de saúde, buscando organizar informações e desenvolver análises que possam ajudar a compreender melhor o funcionamento dos serviços.
+## 🎯 Objetivo
 
-## Projetos
+Praticar e desenvolver habilidades em Análise de Dados por meio de situações simuladas, utilizando dados fictícios para responder perguntas, identificar padrões e transformar dados em informações relevantes.
 
-| Projeto | Descrição | Status |
-|---|---|---|
-| **Projeto 01 — Base de Dados** | Criação e organização das tabelas de pacientes e atendimentos. | Concluído |
-| **Projeto 02 — Estatística com Python** | Análise estatística dos dados, com foco no tempo de espera dos pacientes. | Em desenvolvimento |
-| **Projeto 03 — Relatório Dinâmico** | Construção de relatório com tabelas dinâmicas, gráficos e fórmulas no Excel. | Não iniciado |
-| **Projeto 04 — SQL e Visualização** | Consultas SQL, modelo relacional e visualização de dados. | Não iniciado |
-| **Projeto 05 — Big Data com Python** | Aplicação de conceitos de Big Data e Machine Learning ao tema. | Não iniciado |
+## 📂 Projetos
 
-## Tecnologias e ferramentas
+| Projeto | Descrição |
+|---|---|
+| Projeto 01 – Base de Dados | Criação e organização de uma base de dados fictícia para a unidade de saúde. |
+| Projeto 02 – Análise Estatística | Análise dos dados utilizando Python e Pandas, incluindo cálculos estatísticos e investigação do tempo médio de espera dos pacientes. |
+| Projeto 03 – Relatório Dinâmico | Construção de um relatório no Excel com indicadores, tabelas dinâmicas, gráficos e segmentações de dados. |
+| Projeto 04 | Em desenvolvimento. |
+| Projeto 05 | Em desenvolvimento. |
+
+Cada projeto possui sua própria pasta, com os arquivos e materiais correspondentes.
+
+## 🛠️ Tecnologias e ferramentas
+
+As ferramentas utilizadas variam conforme a necessidade de cada projeto:
 
 - **Python:** manipulação e análise de dados.
-- **Pandas e NumPy:** organização e cálculos estatísticos.
-- **Matplotlib e Seaborn:** visualização de dados.
-- **Google Colab:** desenvolvimento dos notebooks Python.
-- **Google Sheets:** organização e armazenamento das bases.
-- **Excel:** construção de relatórios dinâmicos.
-- **SQL:** consultas e manipulação de bancos de dados relacionais.
-- **Git e GitHub:** versionamento e documentação dos projetos.
+- **Pandas:** organização, tratamento e análise de dados.
+- **Google Colab:** ambiente para execução de notebooks Python.
+- **Google Sheets:** armazenamento e organização de dados.
+- **Excel:** análise, tabelas dinâmicas, indicadores e visualização de dados.
+- **Git e GitHub:** versionamento e organização dos projetos.
 
-## Observação
+## 📊 Análises e atividades desenvolvidas
 
-Todos os dados utilizados nos projetos são fictícios e têm finalidade exclusivamente educacional.
+Ao longo dos projetos, são exploradas diferentes atividades relacionadas à Análise de Dados, como:
+
+- Criação e estruturação de bases de dados.
+- Coleta e organização de informações.
+- Limpeza e tratamento de dados.
+- Análise exploratória e estatística.
+- Cálculos e interpretação de indicadores.
+- Comparação de resultados.
+- Criação de tabelas e gráficos.
+- Desenvolvimento de relatórios e dashboards.
+- Comunicação dos resultados por meio de dados.
+
+## 📁 Organização
+
+O repositório está organizado em pastas individuais para facilitar a identificação e o acesso a cada projeto. Cada pasta pode conter notebooks, planilhas, bases de dados, relatórios e arquivos de documentação.
+
+## ℹ️ Observações
+
+- Todos os dados utilizados são fictícios e destinados exclusivamente a fins educacionais.
+- Os projetos fazem parte de um portfólio de estudos em Análise de Dados.
+- As ferramentas e técnicas são aplicadas de acordo com os objetivos de cada atividade.
 
 ---
 
