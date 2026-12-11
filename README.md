@@ -1,4 +1,4 @@
-# 🏥 Projetos de Análise de Dados
+# Projetos de Análise de Dados
 
 ## 📌 Sobre o repositório
 
@@ -14,12 +14,12 @@ Praticar e desenvolver habilidades em Análise de Dados por meio de situações 
 
 ## 📂 Projetos
 
-| Projeto | Descrição |
+| **Projeto** | **Descrição** |
 |---|---|
 | Projeto 01 – Base de Dados | Criação e organização de uma base de dados fictícia para a unidade de saúde. |
 | Projeto 02 – Análise Estatística | Análise dos dados utilizando Python e Pandas, incluindo cálculos estatísticos e investigação do tempo médio de espera dos pacientes. |
 | Projeto 03 – Relatório Dinâmico | Construção de um relatório no Excel com indicadores, tabelas dinâmicas, gráficos e segmentações de dados. |
-| Projeto 04 | Em desenvolvimento. |
+| Projeto 04 – Análise e Dashboard | Análise dos dados com SQL e Python, desenvolvimento de medidas com DAX e criação de um dashboard interativo no Power BI. |
 | Projeto 05 | Em desenvolvimento. |
 
 Cada projeto possui sua própria pasta, com os arquivos e materiais correspondentes.
@@ -30,9 +30,12 @@ As ferramentas utilizadas variam conforme a necessidade de cada projeto:
 
 - **Python:** manipulação e análise de dados.
 - **Pandas:** organização, tratamento e análise de dados.
+- **SQL:** consultas, integração e análise de bancos de dados.
 - **Google Colab:** ambiente para execução de notebooks Python.
 - **Google Sheets:** armazenamento e organização de dados.
 - **Excel:** análise, tabelas dinâmicas, indicadores e visualização de dados.
+- **Power BI:** criação de dashboards e visualização interativa de dados.
+- **DAX:** criação de medidas e cálculos para análise no Power BI.
 - **Git e GitHub:** versionamento e organização dos projetos.
 
 ## 📊 Análises e atividades desenvolvidas
@@ -42,11 +45,12 @@ Ao longo dos projetos, são exploradas diferentes atividades relacionadas à An�
 - Criação e estruturação de bases de dados.
 - Coleta e organização de informações.
 - Limpeza e tratamento de dados.
+- Consultas e integração de tabelas com SQL.
 - Análise exploratória e estatística.
 - Cálculos e interpretação de indicadores.
 - Comparação de resultados.
-- Criação de tabelas e gráficos.
-- Desenvolvimento de relatórios e dashboards.
+- Criação de tabelas, gráficos e dashboards.
+- Desenvolvimento de relatórios interativos.
 - Comunicação dos resultados por meio de dados.
 
 ## 📁 Organização
