@@ -54,3 +54,7 @@ A análise também mostrou que as médias de tempo de espera entre as especialid
 ---
 
 **Projeto desenvolvido para fins de estudo e construção de portfólio em Análise de Dados.**
+
+---
+
+Desenvolvido durante o Bootcamp de Análise de Dados — Generation Brasil © 2026
